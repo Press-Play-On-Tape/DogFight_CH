@@ -1,0 +1,20 @@
+GIMP Palette
+Name: DogFight
+Columns: 4
+#
+  0   0   0	00 black
+255 255 255	01 white
+ 34 102 187	02 deep sky
+ 68 153 221	03 sky
+136 204 238	04 low sky
+204 221 238	05 haze
+ 34  85  51	06 hedge
+ 68 119  68	07 grass
+119 170  68	08 meadow
+221 204 119	09 linen
+153 102  51	10 wood
+ 68  68  85	11 gunmetal
+170 170 187	12 steel
+221  34  51	13 red
+255 170  34	14 gold
+255   0 255	15 clear

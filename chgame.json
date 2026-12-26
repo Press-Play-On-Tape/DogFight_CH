@@ -1,0 +1,18 @@
+{
+  "id": "dogfight",
+  "title": "DOG FIGHT",
+  "author": "Press Play On Tape",
+  "version": "1.0.0",
+  "description": "A biplane, two machine guns, and a sky full of people who want you out of it. Bank into your turns, get on their tails, and watch your own. Shoot the balloons to mend your plane.",
+  "genre": "Action",
+  "cartImage": "docs/cart.png",
+  "buttons": [
+    {"control": "LEFT / RIGHT", "action": "Bank, and so turn"},
+    {"control": "UP / DOWN", "action": "Dive / climb (the title's menu swaps them)"},
+    {"control": "Climb twice, quickly", "action": "Loop the loop"},
+    {"control": "A", "action": "Full throttle; choose"},
+    {"control": "B", "action": "Fire (hold it, but not until the guns jam)"},
+    {"control": "SELECT", "action": "Cockpit view or chase view"},
+    {"control": "START", "action": "Pause (hold: back to the game menu)"}
+  ]
+}
